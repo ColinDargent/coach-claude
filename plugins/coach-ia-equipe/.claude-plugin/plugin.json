@@ -1,0 +1,10 @@
+{
+  "name": "coach-ia-equipe",
+  "displayName": "Coach Claude",
+  "version": "0.1.0",
+  "description": "Un skill par feature de Claude : lien vers la doc officielle, quand l'utiliser en équipe, pièges et retours terrain. Pour les dirigeants et équipes de PME.",
+  "author": { "name": "Colin Dargent" },
+  "repository": "https://github.com/ColinDargent/coach-claude",
+  "license": "MIT",
+  "keywords": ["claude", "pme", "équipe", "gouvernance", "formation", "skills", "connecteurs"]
+}

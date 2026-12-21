@@ -1,0 +1,12 @@
+{
+  "name": "coach-ia-equipe",
+  "description": "Coach Claude : un skill par feature de Claude, avec la doc officielle, l'usage en équipe et des retours terrain.",
+  "owner": { "name": "Colin Dargent" },
+  "plugins": [
+    {
+      "name": "coach-ia-equipe",
+      "source": "./plugins/coach-ia-equipe",
+      "description": "Coach Claude : doc officielle cartographiée, retours terrain, tenu à jour."
+    }
+  ]
+}
